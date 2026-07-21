@@ -1,0 +1,25 @@
+# 构建产物
+build/
+out/
+x64/
+x86/
+Debug/
+Release/
+
+# 生成的 K 命令脚本输出
+output/
+
+# 工具生成的产物（运行 tools/ 下脚本可重新生成）
+static_functions.md
+class_diagram.mmd
+
+# IDE / 系统文件
+.vs/
+.vscode/
+*.user
+CMakeSettings.json
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.sln
+*.vcxproj*
